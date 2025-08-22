@@ -1,0 +1,15 @@
+{% extends 'index.html' %}
+{% load static %}
+
+{% block content %}
+<br><br><br><br><br><br><br>
+
+<!-- create_destination.html -->
+<form method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+
+  <button type="submit" class="btn btn-warning mt-3">Delete</button>
+</form>
+
+{% endblock %}
